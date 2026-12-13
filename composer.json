@@ -10,9 +10,9 @@
     ],
     "require": {
         "php": ">=8.4 <8.6",
-        "kinetis/framework": "dev-main",
-        "kinetis/storage": "dev-main",
-        "kinetis/revolt-http-client": "dev-main",
+        "kinetis/framework": "^1.37.3",
+        "kinetis/storage": "^1.2.15",
+        "kinetis/revolt-http-client": "^1.9.9",
         "amphp/http-client": "^5.3.8",
         "async-aws/core": "^1.30.0",
         "async-aws/s3": "^3.5.0",
@@ -38,20 +38,6 @@
     "extra": {
         "kinetis": {}
     },
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../framework"
-        },
-        {
-            "type": "path",
-            "url": "../storage"
-        },
-        {
-            "type": "path",
-            "url": "../revolt-http-client"
-        }
-    ],
     "config": {
         "sort-packages": true,
         "allow-plugins": {
